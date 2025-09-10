@@ -1,5 +1,5 @@
 {
   "licencias_validas": [
-    {"device_id": "FRT-96587F-A583CF", "vencimiento": "2026-12-31"}
+    {"device_id": "FRT-053D27-603925", "vencimiento": "2026-12-31"}
   ]
 }
